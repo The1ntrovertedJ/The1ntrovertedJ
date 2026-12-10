@@ -8,9 +8,9 @@
  
 <p align="center">
   <a href="https://yourwebsite.com"><img alt="Website" src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:you@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://x.com/YOUR_HANDLE"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/theintrovertedj"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/u/0/#inbox"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://x.com/TheIntrovertedJ"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
  
 ---
@@ -19,14 +19,13 @@
  
 ```ts
 const developer = {
-  name: "YOUR NAME",
+  name: "Japhet Daisi",
   role: "Software Engineer",
-  location: "YOUR CITY, COUNTRY",
-  building: "PROJECT or COMPANY",
+  location: "Lagos, Nigeria",
+  building: "Verza",
   learning: ["Rust", "System Design"],
   focus: ["Backend", "APIs", "Developer Experience"],
-  askMeAbout: ["TOPIC 1", "TOPIC 2", "TOPIC 3"],
-  funFact: "SOMETHING MEMORABLE",
+  funFact: "I hate bugs🐞",
   openToWork: true,
 } as const;
 ```
