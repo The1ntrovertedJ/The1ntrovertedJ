@@ -50,7 +50,7 @@ const developer = {
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
  
-## `~/projects`
+## `Projects`
  
 <!-- Replace repo= with the name of each of your repos -->
 <table>
@@ -80,7 +80,7 @@ const developer = {
   </tr>
 </table>
   
-## `~/stats`
+## `Stats`
  
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=The1ntrovertedJ&theme=tokyonight&hide_border=true" />
