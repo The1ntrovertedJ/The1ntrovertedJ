@@ -5,14 +5,14 @@
  
 <p align="center">
   <a href="https://yourwebsite.com"><img alt="Website" src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="www.linkedin.com/in/theintrovertedj"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/theintrovertedj"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://mail.google.com/mail/u/0/#inbox"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://x.com/TheIntrovertedJ"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
  
 ---
  
-## `~/about`
+## `About`
  
 ```ts
 const developer = {
@@ -27,13 +27,13 @@ const developer = {
 } as const;
 ```
  
-## `~/stack`
+## `Stack`
  
 **Languages**
  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
  
 **Frontend and Backend**
  
@@ -79,33 +79,8 @@ const developer = {
     </td>
   </tr>
 </table>
- 
-## `~/career`
- 
-<details>
-<summary><code>git log --graph --oneline</code></summary>
- 
-```mermaid
-gitGraph
-  commit id: "Wrote first line of code"
-  commit id: "Shipped first project"
-  branch internship
-  checkout internship
-  commit id: "Internship at COMPANY"
-  checkout main
-  merge internship
-  commit id: "Junior Developer at COMPANY"
-  commit id: "Software Engineer at COMPANY" tag: "HEAD"
-```
- 
-</details>
- 
+  
 ## `~/stats`
- 
-<p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?The1ntrovertedJ=The1ntrovertedJ&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?The1ntrovertedJ=The1ntrovertedJ&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
  
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=The1ntrovertedJ&theme=tokyonight&hide_border=true" />
@@ -127,8 +102,3 @@ gitGraph
 ```
  NORMAL │ git:main │ README.md                           utf-8 │ markdown │ 1:1
 ```
- 
-<p align="center">
-  <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
-</p>
- 
