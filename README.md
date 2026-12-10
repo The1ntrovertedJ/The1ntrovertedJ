@@ -1,6 +1,3 @@
-<p align="center">
-  <img width="100%" alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I'm%20YOUR%20NAME&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer&descSize=20&descAlignY=58" />
-</p>
  
 <p align="center">
   <img src="./terminal.svg" width="720" alt="Terminal window: whoami, cat stack.txt, git log" />
@@ -36,7 +33,7 @@ const developer = {
  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-3776AB?style=for-the-badge&logo=python&logoColor=white)
  
 **Frontend and Backend**
  
@@ -106,12 +103,12 @@ gitGraph
 ## `~/stats`
  
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?the1ntrovertedj=The1ntrovertedJ&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?the1ntrovertedj=The1ntrovertedJ&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
  
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=The1ntrovertedJ&theme=tokyonight&hide_border=true" />
 </p>
  
 <!-- Needs .github/workflows/snake.yml to have run once -->
