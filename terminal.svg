@@ -26,12 +26,12 @@
   <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
   <circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
   <circle cx="68" cy="20" r="6" fill="#27c93f"/>
-  <text class="mono title" x="400" y="25" text-anchor="middle">yourname@dev: ~</text>
+  <text class="mono title" x="400" y="25" text-anchor="middle">japhet@dev: ~</text>
 
   <!-- 1: whoami -->
   <text class="mono t" x="24" y="80" xml:space="preserve"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
   <rect class="cover" x="18" y="61" width="764" height="26" style="animation-delay:.5s;animation-duration:.7s;animation-timing-function:steps(8)"/>
-  <text class="mono t late o" x="24" y="106" style="animation-delay:1.4s"><tspan class="hl">YOUR NAME</tspan> · Software Engineer</text>
+  <text class="mono t late o" x="24" y="106" style="animation-delay:1.4s"><tspan class="hl">Japhet</tspan> · Software Engineer</text>
 
   <!-- 2: cat stack.txt -->
   <text class="mono t" x="24" y="146" xml:space="preserve"><tspan class="prompt">$ </tspan><tspan class="cmd">cat stack.txt</tspan></text>
