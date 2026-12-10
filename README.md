@@ -3,7 +3,7 @@
 </p>
  
 <p align="center">
-  <img src="./assets/terminal.svg" width="720" alt="Terminal window: whoami, cat stack.txt, git log" />
+  <img src="./terminal.svg" width="720" alt="Terminal window: whoami, cat stack.txt, git log" />
 </p>
  
 <p align="center">
