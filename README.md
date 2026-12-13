@@ -1,19 +1,4 @@
  
-<!--
-  Setup: replace every YOUR_USERNAME, the project names and the placeholder text below.
-  This only works as your profile README if the repo is public and named exactly like your username.
--->
- 
-<div align="center">
- 
-<img src="./terminal.svg" alt="A neovim terminal showing my setup, socials, sponsor links and GitHub stats" width="100%">
- 
-<br><br>
-
-</div>
- 
-<br>
- 
 ```console
 japhy@github:~$ cowsay -f tux "hello, world! welcome to my profile."
  ______________________________________
@@ -42,11 +27,11 @@ ask_me     TypeScript, Neovim, distributed systems
 fun_fact   I run :checkhealth on my life, too.
 ```
  
-### `japhy@github:~$ ls -la ~/projects`
+## `japhy@github:~$ ls -la ~/projects`
  
 | project | what it does | stars |
 | :--- | :--- | :--- |
-| [**project-one**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions and it's for the LAPO babies | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**Mentarly**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions and it's for the LAPO babies | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
 | [**project-two**](https://github.com/The1ntrovertedJ/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
 | [**dotfiles**](https://github.com/The1ntrovertedJ/dotfiles) | My neovim, zsh and tmux setup | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/dotfiles?style=flat-square&labelColor=313244&color=f9e2af) |
  
