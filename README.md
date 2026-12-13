@@ -26,14 +26,12 @@ learning   Rust, WebAssembly
 ask_me     TypeScript, Neovim, distributed systems
 fun_fact   I run :checkhealth on my life, too.
 ```
- 
 ## `japhy@github:~$ ls -la ~/projects`
  
 | project | what it does | stars |
 | :--- | :--- | :--- |
-| [**Mentarly**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions and it's for the LAPO babies | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**Mentarly**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions like a LAPO baby | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
 | [**project-two**](https://github.com/The1ntrovertedJ/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
-| [**dotfiles**](https://github.com/The1ntrovertedJ/dotfiles) | My neovim, zsh and tmux setup | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/dotfiles?style=flat-square&labelColor=313244&color=f9e2af) |
  
 ```console
 japhy@github:~$ ./boot-skills.sh
