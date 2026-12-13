@@ -1,104 +1,86 @@
  
-<p align="center">
-  <img src="./terminal.svg" width="720" alt="Terminal window: whoami, cat stack.txt, git log" />
-</p>
+<!--
+  Setup: replace every YOUR_USERNAME, the project names and the placeholder text below.
+  This only works as your profile README if the repo is public and named exactly like your username.
+-->
  
-<p align="center">
-  <a href="https://yourwebsite.com"><img alt="Website" src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/theintrovertedj"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://mail.google.com/mail/u/0/#inbox"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://x.com/TheIntrovertedJ"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-</p>
+<div align="center">
  
----
+<img src="./assets/terminal.svg" alt="A neovim terminal showing my setup, socials, sponsor links and GitHub stats" width="100%">
  
-## `About`
+<br><br>
  
-```ts
-const developer = {
-  name: "Japhet Daisi",
-  role: "Software Engineer",
-  location: "Lagos, Nigeria",
-  building: "Verza",
-  learning: ["Rust", "System Design"],
-  focus: ["Backend", "APIs", "Developer Experience"],
-  funFact: "I hate bugs🐞",
-  openToWork: true,
-} as const;
+<a href="https://github.com/YOUR_USERNAME"><img alt="github" src="https://img.shields.io/badge/github-follow-89b4fa?style=for-the-badge&labelColor=313244"></a>
+<a href="https://x.com/YOUR_USERNAME"><img alt="x" src="https://img.shields.io/badge/x-follow-cdd6f4?style=for-the-badge&labelColor=313244"></a>
+<a href="https://linkedin.com/in/YOUR_USERNAME"><img alt="linkedin" src="https://img.shields.io/badge/linkedin-connect-74c7ec?style=for-the-badge&labelColor=313244"></a>
+<a href="https://youtube.com/@YOUR_USERNAME"><img alt="youtube" src="https://img.shields.io/badge/youtube-subscribe-f38ba8?style=for-the-badge&labelColor=313244"></a>
+<a href="mailto:you@example.com"><img alt="mail" src="https://img.shields.io/badge/mail-say%20hi-a6e3a1?style=for-the-badge&labelColor=313244"></a>
+<a href="https://github.com/sponsors/YOUR_USERNAME"><img alt="sponsor" src="https://img.shields.io/badge/%E2%99%A5%20sponsor-github-f5c2e7?style=for-the-badge&labelColor=313244"></a>
+ 
+</div>
+ 
+<br>
+ 
+```console
+visitor@github:~$ cowsay -f tux "hello, world! welcome to my profile."
+ ______________________________________
+< hello, world! welcome to my profile. >
+ --------------------------------------
+   \
+    \
+        .--.
+       |o_o |
+       |:_/ |
+      //   \ \
+     (|     | )
+    /'\_   _/`\
+    \___)=(___/
 ```
  
-## `Stack`
+```console
+visitor@github:~$ cat ~/about.txt
+name       Your Name
+handle     @YOUR_USERNAME
+role       Software Engineer
+based_in   Somewhere on Earth
+building   your-current-project
+learning   Rust, WebAssembly
+ask_me     TypeScript, Neovim, distributed systems
+fun_fact   I run :checkhealth on my life, too.
+```
  
-**Languages**
+### `visitor@github:~$ ls -la ~/projects`
  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+| project | what it does | stars |
+| :--- | :--- | :--- |
+| [**project-one**](https://github.com/YOUR_USERNAME/project-one) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-one?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**project-two**](https://github.com/YOUR_USERNAME/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**dotfiles**](https://github.com/YOUR_USERNAME/dotfiles) | My neovim, zsh and tmux setup | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/dotfiles?style=flat-square&labelColor=313244&color=f9e2af) |
  
-**Frontend and Backend**
+```console
+visitor@github:~$ ./boot-skills.sh
+[  OK  ] Started TypeScript, React and Node.js.
+[  OK  ] Started Go, PostgreSQL and Docker.
+[ WARN ] Rust: still negotiating with the borrow checker.
+[FAILED] Failed to center div: no known fix.
+```
  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+```console
+visitor@github:~$ cat SPONSORS.md
+♥ If something I've built saved you time, sponsoring helps me keep it maintained.
+→ github.com/sponsors/YOUR_USERNAME
+```
  
-**Data and Tools**
+[![Sponsor me on GitHub](https://img.shields.io/badge/%E2%99%A5%20sponsor%20me-github%20sponsors-f5c2e7?style=for-the-badge&labelColor=313244)](https://github.com/sponsors/YOUR_USERNAME)
  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
- 
-## `Projects`
- 
-<!-- Replace repo= with the name of each of your repos -->
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/YOUR_USERNAME/project-one">
-        <img alt="project-one" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-one&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/YOUR_USERNAME/project-two">
-        <img alt="project-two" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-two&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/YOUR_USERNAME/project-three">
-        <img alt="project-three" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-three&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/YOUR_USERNAME/project-four">
-        <img alt="project-four" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-four&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-</table>
-  
+```console
+visitor@github:~$ exit
+logout
+Connection to github.com closed.
+```
 ## `Stats`
  
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=The1ntrovertedJ&theme=tokyonight&hide_border=true" />
 </p>
  
-<!-- Needs .github/workflows/snake.yml to have run once -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The1ntrovertedJ/The1ntrovertedJ/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/The1ntrovertedJ/The1ntrovertedJ/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
- 
----
- 
-<p align="center"><code>// open to collaborations and interesting problems</code></p>
- 
-```
- NORMAL │ git:main │ README.md                           utf-8 │ markdown │ 1:1
-```
