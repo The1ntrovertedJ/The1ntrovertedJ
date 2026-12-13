@@ -6,23 +6,16 @@
  
 <div align="center">
  
-<img src="./assets/terminal.svg" alt="A neovim terminal showing my setup, socials, sponsor links and GitHub stats" width="100%">
+<img src="./terminal.svg" alt="A neovim terminal showing my setup, socials, sponsor links and GitHub stats" width="100%">
  
 <br><br>
- 
-<a href="https://github.com/YOUR_USERNAME"><img alt="github" src="https://img.shields.io/badge/github-follow-89b4fa?style=for-the-badge&labelColor=313244"></a>
-<a href="https://x.com/YOUR_USERNAME"><img alt="x" src="https://img.shields.io/badge/x-follow-cdd6f4?style=for-the-badge&labelColor=313244"></a>
-<a href="https://linkedin.com/in/YOUR_USERNAME"><img alt="linkedin" src="https://img.shields.io/badge/linkedin-connect-74c7ec?style=for-the-badge&labelColor=313244"></a>
-<a href="https://youtube.com/@YOUR_USERNAME"><img alt="youtube" src="https://img.shields.io/badge/youtube-subscribe-f38ba8?style=for-the-badge&labelColor=313244"></a>
-<a href="mailto:you@example.com"><img alt="mail" src="https://img.shields.io/badge/mail-say%20hi-a6e3a1?style=for-the-badge&labelColor=313244"></a>
-<a href="https://github.com/sponsors/YOUR_USERNAME"><img alt="sponsor" src="https://img.shields.io/badge/%E2%99%A5%20sponsor-github-f5c2e7?style=for-the-badge&labelColor=313244"></a>
- 
+
 </div>
  
 <br>
  
 ```console
-visitor@github:~$ cowsay -f tux "hello, world! welcome to my profile."
+japhy@github:~$ cowsay -f tux "hello, world! welcome to my profile."
  ______________________________________
 < hello, world! welcome to my profile. >
  --------------------------------------
@@ -38,27 +31,27 @@ visitor@github:~$ cowsay -f tux "hello, world! welcome to my profile."
 ```
  
 ```console
-visitor@github:~$ cat ~/about.txt
-name       Your Name
-handle     @YOUR_USERNAME
+japhy@github:~$ cat ~/about.txt
+name       Japhet
+handle     @The1ntrovertedJ
 role       Software Engineer
 based_in   Somewhere on Earth
-building   your-current-project
+building   Verza
 learning   Rust, WebAssembly
 ask_me     TypeScript, Neovim, distributed systems
 fun_fact   I run :checkhealth on my life, too.
 ```
  
-### `visitor@github:~$ ls -la ~/projects`
+### `japhy@github:~$ ls -la ~/projects`
  
 | project | what it does | stars |
 | :--- | :--- | :--- |
-| [**project-one**](https://github.com/YOUR_USERNAME/project-one) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-one?style=flat-square&labelColor=313244&color=f9e2af) |
-| [**project-two**](https://github.com/YOUR_USERNAME/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
-| [**dotfiles**](https://github.com/YOUR_USERNAME/dotfiles) | My neovim, zsh and tmux setup | ![stars](https://img.shields.io/github/stars/YOUR_USERNAME/dotfiles?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**project-one**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions and it's for the LAPO babies | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**project-two**](https://github.com/The1ntrovertedJ/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
+| [**dotfiles**](https://github.com/The1ntrovertedJ/dotfiles) | My neovim, zsh and tmux setup | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/dotfiles?style=flat-square&labelColor=313244&color=f9e2af) |
  
 ```console
-visitor@github:~$ ./boot-skills.sh
+japhy@github:~$ ./boot-skills.sh
 [  OK  ] Started TypeScript, React and Node.js.
 [  OK  ] Started Go, PostgreSQL and Docker.
 [ WARN ] Rust: still negotiating with the borrow checker.
@@ -66,15 +59,15 @@ visitor@github:~$ ./boot-skills.sh
 ```
  
 ```console
-visitor@github:~$ cat SPONSORS.md
+japhy@github:~$ cat SPONSORS.md
 ♥ If something I've built saved you time, sponsoring helps me keep it maintained.
-→ github.com/sponsors/YOUR_USERNAME
+→ github.com/sponsors/The1ntrovertedJ
 ```
  
-[![Sponsor me on GitHub](https://img.shields.io/badge/%E2%99%A5%20sponsor%20me-github%20sponsors-f5c2e7?style=for-the-badge&labelColor=313244)](https://github.com/sponsors/YOUR_USERNAME)
+[![Sponsor me on GitHub](https://img.shields.io/badge/%E2%99%A5%20sponsor%20me-github%20sponsors-f5c2e7?style=for-the-badge&labelColor=313244)](https://github.com/sponsors/The1ntrovertedJ)
  
 ```console
-visitor@github:~$ exit
+japhy@github:~$ exit
 logout
 Connection to github.com closed.
 ```
