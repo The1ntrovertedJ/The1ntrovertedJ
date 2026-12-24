@@ -13,9 +13,7 @@ japhy@github:~$ cowsay -f tux "hello, world! welcome to my profile."
      (|     | )
     /'\_   _/`\
     \___)=(___/
-```
- 
-```console
+
 japhy@github:~$ cat ~/about.txt
 name       Japhet
 handle     @The1ntrovertedJ
@@ -25,7 +23,7 @@ building   Verza
 learning   Rust, WebAssembly
 ask_me     TypeScript, Neovim, distributed systems
 fun_fact   I run :checkhealth on my life, too.
-```
+
 ## `japhy@github:~$ ls -la ~/projects`
  
 | project | what it does | stars |
@@ -33,23 +31,22 @@ fun_fact   I run :checkhealth on my life, too.
 | [**Mentarly**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions like a LAPO baby | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
 | [**project-two**](https://github.com/The1ntrovertedJ/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
  
-```console
 japhy@github:~$ ./boot-skills.sh
 [  OK  ] Started TypeScript, React and Node.js.
 [  OK  ] Started Go, PostgreSQL and Docker.
 [ WARN ] Rust: still negotiating with the borrow checker.
 [FAILED] Failed to center div: no known fix.
-```
+
  
-```console
+
 japhy@github:~$ cat SPONSORS.md
 ♥ If something I've built saved you time, sponsoring helps me keep it maintained.
 → github.com/sponsors/The1ntrovertedJ
-```
+
  
 [![Sponsor me on GitHub](https://img.shields.io/badge/%E2%99%A5%20sponsor%20me-github%20sponsors-f5c2e7?style=for-the-badge&labelColor=313244)](https://github.com/sponsors/The1ntrovertedJ)
  
-```console
+
 japhy@github:~$ exit
 logout
 Connection to github.com closed.
