@@ -1,59 +1,27 @@
+#Hi, I’m Japhet👋
  
-```console
-japhy@github:~$ cowsay -f tux "hello, world! welcome to my profile."
- ______________________________________
-< hello, world! welcome to my profile. >
- --------------------------------------
-   \
-    \
-        .--.
-       |o_o |
-       |:_/ |
-      //   \ \
-     (|     | )
-    /'\_   _/`\
-    \___)=(___/
-
-japhy@github:~$ cat ~/about.txt
-name       Japhet
-handle     @The1ntrovertedJ
-role       Software Engineer
-based_in   Somewhere on Earth
-building   Verza
-learning   Rust, WebAssembly
-ask_me     TypeScript, Neovim, distributed systems
-fun_fact   I run :checkhealth on my life, too.
-
-## `japhy@github:~$ ls -la ~/projects`
+I’m a student / developer / self-taught (over)tinkerer who likes making and creating tech stuff (ifykyk).
  
-| project | what it does | stars |
-| :--- | :--- | :--- |
-| [**Mentarly**](https://github.com/The1ntrovertedJ/Mentarly) | This is for managing your subscriptions like a LAPO baby | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/Mentarly?style=flat-square&labelColor=313244&color=f9e2af) |
-| [**project-two**](https://github.com/The1ntrovertedJ/project-two) | One line on what it does and who it's for | ![stars](https://img.shields.io/github/stars/The1ntrovertedJ/project-two?style=flat-square&labelColor=313244&color=f9e2af) |
+## Right now
  
-japhy@github:~$ ./boot-skills.sh
-[  OK  ] Started TypeScript, React and Node.js.
-[  OK  ] Started Go, PostgreSQL and Docker.
-[ WARN ] Rust: still negotiating with the borrow checker.
-[FAILED] Failed to center div: no known fix.
-
+- Building **Mentarly**: A subscription management app.
+- Learning **everyting**, and still wrestling with life
+- Happy to chat or collaborate on the next big thing
  
-
-japhy@github:~$ cat SPONSORS.md
-♥ If something I've built saved you time, sponsoring helps me keep it maintained.
-→ github.com/sponsors/The1ntrovertedJ
-
+## What I work with
  
-[![Sponsor me on GitHub](https://img.shields.io/badge/%E2%99%A5%20sponsor%20me-github%20sponsors-f5c2e7?style=for-the-badge&labelColor=313244)](https://github.com/sponsors/The1ntrovertedJ)
+Java, Typescript · React · NoSql · Mouse
  
-
-japhy@github:~$ exit
-logout
-Connection to github.com closed.
-```
-## `Stats`
+## Outside the code
  
-<p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=The1ntrovertedJ&theme=tokyonight&hide_border=true" />
-</p>
+You’ll usually find me hooping or mentally destroying myself with some kafka.
+ 
+## Say hello
+ 
+[Email](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-handle) · [Website](https://example.com)
+ 
+---
+ 
+*Not everything here is polished. Some repos are experiments, and I learn from those too.*
+ 
  
